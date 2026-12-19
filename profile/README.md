@@ -1,6 +1,5 @@
 <p align="center">
-  <img src="./
-Gemini_Generated_Gif (1).gif" alt="Kiplimo Labs" width="320" />
+  <img src="./Gemini_Generated_Gif%20(1).gif" alt="Kiplimo Labs" width="320" />
 </p>
 
 # Kiplimo Labs
